@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ポモドーロ・タイマー</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <div class="mode-label" id="mode-label">作業中</div>
+    <div class="display" id="display">25:00</div>
+    <div class="session-info">
+      セッション <span id="session-count">1</span> / <span id="session-total">4</span>
+    </div>
+
+    <div class="buttons">
+      <button id="start" class="primary">スタート</button>
+      <button id="pause">一時停止</button>
+      <button id="skip">スキップ</button>
+      <button id="reset" class="reset">リセット</button>
+    </div>
+
+    <details class="settings">
+      <summary>設定</summary>
+      <div class="settings-grid">
+        <label>作業時間（分）<input type="number" id="work-min" min="1" max="120" value="25"></label>
+        <label>短い休憩（分）<input type="number" id="short-min" min="1" max="60" value="5"></label>
+        <label>長い休憩（分）<input type="number" id="long-min" min="1" max="60" value="15"></label>
+        <label>長休憩までの作業回数<input type="number" id="cycle-count" min="2" max="10" value="4"></label>
+      </div>
+      <button id="apply-settings" class="apply">設定を適用</button>
+    </details>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
